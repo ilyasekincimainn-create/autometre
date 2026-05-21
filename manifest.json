@@ -1,0 +1,18 @@
+{
+  "name": "AutoMate Pro",
+  "short_name": "AutoMate",
+  "description": "Akıllı Araç Asistanı ve Sürüş Takip Sistemi",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#060609",
+  "theme_color": "#0a84ff",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
